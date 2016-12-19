@@ -7,7 +7,7 @@
 * Free Manuals for Free Software = http://en.flossmanuals.net/
 * FLOSS research resources  =  http://flosshub.org/
 * FLOSS - UK = https://www.flossuk.org/
-* software Freedom conservancy = https://sfconservancy.org/
+* Software Freedom Conservancy = https://sfconservancy.org/
 
 
 
